@@ -151,4 +151,4 @@ Vendor features, plans and prices change. Check the vendor's own pages before yo
 
 MIT License. See [LICENSE](LICENSE). Copyright (c) 2026 Adnan Ashraf.
 
-Last updated: 2026-11-11
+Last updated: 2026-12-02
